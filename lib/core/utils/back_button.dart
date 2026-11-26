@@ -1,0 +1,26 @@
+import 'package:flutter/material.dart';
+import 'package:otlob/core/utils/app_assets.dart';
+
+class backButton extends StatelessWidget {
+  void Function()? onTap;
+  backButton({
+    super.key,
+    this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return InkWell(
+      onTap: onTap,
+      child: Container(
+        width: 45,
+        height: 45,
+        decoration: BoxDecoration(
+          color: const Color.fromARGB(255, 238, 130, 130),
+          borderRadius: BorderRadius.circular(10),
+        ),
+        child: Image.asset(AppAssets.backBtn),
+      ),
+    );
+  }
+}
